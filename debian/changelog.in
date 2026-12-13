@@ -1,4 +1,13 @@
-machinekit-hal (0.5.0) unstable; urgency=medium
+machinekit-hal (0.4.2-1.git14981b1be~focal) focal; urgency=low
+
+  * Commit: 14981b1be2427375a7d54111e8c63b5ef351f2e7
+  * rtapi: rt-preempt/posix get_time hook on CLOCK_MONOTONIC
+  * Build for Ubuntu Focal with DEB_BUILD_ARCH amd64 and DEB_HOST_ARCH amd64
+    as an 21104th rebuild
+
+ -- Rogge <drogge@tormach.com>  Sat, 31 Oct 2026 10:49:46 -0500
+
+machinekit-hal (0.4.1) unstable; urgency=medium
 
   * Port to Ubuntu Jammy
   * Stop CI builds for Buster, Bullseye, Focal
